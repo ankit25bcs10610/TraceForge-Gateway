@@ -2781,6 +2781,126 @@
       color: color-mix(in srgb, var(--theme-text) 92%, white 8%);
     }
 
+    body[data-theme] .hero {
+      padding-top: clamp(4.5rem, 6.5vw, 6.4rem);
+      padding-bottom: clamp(3.4rem, 5.5vw, 5rem);
+    }
+
+    body[data-theme] .hero-grid {
+      grid-template-columns: minmax(0, 0.86fr) minmax(560px, 1.05fr);
+      gap: clamp(2rem, 4vw, 3.3rem);
+      align-items: center;
+    }
+
+    body[data-theme] .hero h1 {
+      max-width: 720px;
+      font-size: clamp(3.35rem, 5vw, 5rem);
+      line-height: 0.94;
+      margin-top: 1rem;
+      margin-bottom: 1.1rem;
+    }
+
+    body[data-theme] .hero-panel {
+      width: 100%;
+      max-height: none;
+      overflow: hidden;
+    }
+
+    body[data-theme] .hero-panel .product-shell {
+      height: min(41vw, 430px);
+      min-height: 400px;
+      grid-template-columns: 240px minmax(0, 1fr);
+      overflow: hidden;
+    }
+
+    body[data-theme] .hero-panel .side {
+      padding: 1rem;
+    }
+
+    body[data-theme] .hero-panel .side-logo {
+      margin-bottom: 1rem;
+    }
+
+    body[data-theme] .hero-panel .side-item {
+      min-height: 38px;
+      margin-bottom: 0.18rem;
+      padding: 0.55rem 0.62rem;
+      font-size: 0.86rem;
+    }
+
+    body[data-theme] .hero-panel .dash {
+      padding: 1rem;
+      min-width: 0;
+      overflow: hidden;
+    }
+
+    body[data-theme] .hero-panel .dash-title {
+      max-width: 260px;
+      font-size: 1.15rem;
+      line-height: 1.08;
+    }
+
+    body[data-theme] .hero-panel .dash-search {
+      width: min(210px, 42%);
+      height: 32px;
+    }
+
+    body[data-theme] .hero-panel .metric-row {
+      gap: 0.7rem;
+      margin-bottom: 0.65rem;
+    }
+
+    body[data-theme] .hero-panel .metric {
+      padding: 0.78rem;
+      min-height: 92px;
+    }
+
+    body[data-theme] .hero-panel .metric strong {
+      font-size: clamp(1.45rem, 2.1vw, 1.95rem);
+    }
+
+    body[data-theme] .hero-panel .dash-main {
+      grid-template-columns: minmax(0, 1.15fr) minmax(180px, 0.75fr);
+      gap: 0.7rem;
+      margin-bottom: 0;
+    }
+
+    body[data-theme] .hero-panel .chart,
+    body[data-theme] .hero-panel .trace-card {
+      min-height: 205px;
+      padding: 0.85rem;
+    }
+
+    body[data-theme] .hero-panel .bars {
+      height: 128px;
+      gap: 0.28rem;
+    }
+
+    body[data-theme] .hero-panel .trace-row {
+      gap: 0.5rem;
+      font-size: 0.78rem;
+    }
+
+    body[data-theme] .hero-panel .table-card {
+      display: none;
+    }
+
+    body[data-theme] .proof-line {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.6rem;
+      max-width: 650px;
+    }
+
+    body[data-theme] .proof-line > span {
+      min-height: 40px;
+      max-width: 100%;
+      padding: 0.42rem 0.75rem;
+      white-space: normal;
+      line-height: 1.25;
+    }
+
     body[data-theme] .table-row:first-child {
       background: color-mix(in srgb, var(--theme-card) 75%, var(--theme-accent) 12%);
       color: var(--theme-text);
